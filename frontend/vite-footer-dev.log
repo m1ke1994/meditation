@@ -1,0 +1,32 @@
+
+> frontend@0.0.0 dev
+> vite --host 0.0.0.0
+
+Port 5173 is in use, trying another one...
+Port 5174 is in use, trying another one...
+
+  [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m502[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5175[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://10.8.0.29:[1m5175[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://100.117.56.1:[1m5175[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.1.69:[1m5175[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://172.20.144.1:[1m5175[22m/[39m
+[2m17:21:10[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/AppHeader.vue, /src/style.css[22m
+[2m17:21:26[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/AppFooter.vue, /src/style.css[22m
+[2m17:22:00[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/AppHeader.vue, /src/style.css[22m
+[2m17:24:03[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/AppFooter.vue, /src/style.css[22m
+[2m17:24:03[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/AppHeader.vue, /src/style.css[22m
+[2m17:24:49[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/AppHeader.vue, /src/style.css[22m
+[2m17:24:53[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/AppHeader.vue, /src/style.css[22m
+[2m17:24:57[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/AppHeader.vue, /src/style.css[22m
+[2m17:25:14[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/AppFooter.vue, /src/style.css[22m
+[2m17:26:02[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/AppHeader.vue, /src/style.css[22m
+[2m17:26:06[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/AppHeader.vue, /src/style.css[22m
+[2m17:26:47[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/AppHeader.vue, /src/style.css[22m
+[2m17:26:52[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/AppHeader.vue, /src/style.css[22m
+[2m17:26:57[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/AppHeader.vue, /src/style.css[22m
+[2m17:27:01[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/AppHeader.vue, /src/style.css[22m
+[2m17:27:09[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/AppHeader.vue, /src/style.css[22m
+[2m17:27:31[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/AppFooter.vue, /src/style.css[22m
+[2m17:28:56[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/AppHeader.vue, /src/style.css[22m

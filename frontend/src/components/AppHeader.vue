@@ -63,7 +63,7 @@ const centerAndScaleModel = (model) => {
   const maxAxis = Math.max(size.x, size.y, size.z) || 1
 
   model.position.sub(center)
-  model.position.y += 0.5
+  model.position.y += 0.7
   model.scale.setScalar(2 / maxAxis)
 }
 
@@ -92,13 +92,13 @@ const animate = () => {
   const time = performance.now() * 0.001
 
   if (diceModel) {
-    const targetX = isMobileDevice ? 0.35 + Math.sin(time * 0.9) * 0.12 : 0.35 + pointerY * 0.42
-    const targetY = isMobileDevice ? time * 0.75 : time * 0.35 + pointerX * 0.95
-    const targetZ = isMobileDevice ? 0.08 : pointerX * 0.18
+    const targetX = isMobileDevice ? 0.35 + Math.sin(time * 0.9) * 0.12 : 0.35 - pointerY * 0.62
+    const targetY = isMobileDevice ? time * 0.75 : 0.55 + pointerX * 1.15
+    const targetZ = isMobileDevice ? 0.08 : 0.08 + pointerX * 0.2 - pointerY * 0.12
 
-    diceModel.rotation.x += (targetX - diceModel.rotation.x) * 0.075
-    diceModel.rotation.y += (targetY - diceModel.rotation.y) * 0.075
-    diceModel.rotation.z += (targetZ - diceModel.rotation.z) * 0.075
+    diceModel.rotation.x += (targetX - diceModel.rotation.x) * 0.09
+    diceModel.rotation.y += (targetY - diceModel.rotation.y) * 0.09
+    diceModel.rotation.z += (targetZ - diceModel.rotation.z) * 0.09
   }
 
   renderer.render(scene, camera)
@@ -111,13 +111,13 @@ const initThree = () => {
   isMobileDevice = window.matchMedia('(pointer: coarse)').matches
 
   scene = new THREE.Scene()
-  camera = new THREE.PerspectiveCamera(34, 1, 0.1, 100)
-  camera.position.set(0, 0, 4.8)
+  camera = new THREE.PerspectiveCamera(32, 1, 0.1, 100)
+  camera.position.set(0, 0, 5)
 
   renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true })
   renderer.outputColorSpace = THREE.SRGBColorSpace
   renderer.setClearColor(0x000000, 0)
-  renderer.domElement.className = 'block h-8 w-8'
+  renderer.domElement.className = 'block h-full w-full'
   renderer.domElement.setAttribute('aria-hidden', 'true')
   diceContainer.value.appendChild(renderer.domElement)
 
@@ -207,14 +207,14 @@ onBeforeUnmount(() => {
 
       <RouterLink
         to="/"
-        class="flex items-center justify-center gap-2.5 justify-self-center whitespace-nowrap text-[13px] font-semibold uppercase tracking-[0.22em] text-white sm:text-sm md:text-base"
+        class="flex items-center justify-center gap-2.5 justify-self-center whitespace-nowrap text-[13px] font-semibold uppercase leading-none tracking-[0.22em] text-white sm:text-sm md:text-base"
         aria-label="Лила Москва"
         @click="closeMenu"
       >
         <span>ЛИЛА</span>
         <span
           ref="diceContainer"
-          class="relative flex h-12 w-12 shrink-0 items-center justify-center overflow-visible"
+          class="relative flex h-14 w-14 shrink-0 items-center justify-center overflow-visible md:h-16 md:w-16"
           role="img"
           aria-label="3D кубик"
         />
