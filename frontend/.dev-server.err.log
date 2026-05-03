@@ -220,3 +220,22 @@
       at async PluginContainer.transform (file:///C:/Users/Alex/Desktop/%D0%BC%D0%B5%D0%B4%D0%B8%D1%82%D0%B0%D1%83%D0%B8%D1%8F/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
       at async loadAndTransform (file:///C:/Users/Alex/Desktop/%D0%BC%D0%B5%D0%B4%D0%B8%D1%82%D0%B0%D1%83%D0%B8%D1%8F/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
       at async viteTransformMiddleware (file:///C:/Users/Alex/Desktop/%D0%BC%D0%B5%D0%B4%D0%B8%D1%82%D0%B0%D1%83%D0%B8%D1%8F/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24)
+[2m17:40:14[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to load url /src/components/AppAbout.vue (resolved id: C:/Users/Alex/Desktop/медитауия/frontend/src/components/AppAbout.vue) in C:/Users/Alex/Desktop/медитауия/frontend/src/App.vue. Does the file exist?
+[2m17:41:53[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to resolve import "./components/AppAbout.vue" from "src/App.vue". Does the file exist?
+[2m17:41:53[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "./components/AppAbout.vue" from "src/App.vue". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/Alex/Desktop/медитауия/frontend/src/App.vue[39m:3:23
+[33m  1  |  import AppHeader from './components/AppHeader.vue'
+  2  |  import AppAbout from './components/AppAbout.vue'
+     |                        ^
+  3  |  import AppFooter from './components/AppFooter.vue'
+  4  |  import AppHero from './components/AppHero.vue'[39m
+      at TransformPluginContext._formatError (file:///C:/Users/Alex/Desktop/%D0%BC%D0%B5%D0%B4%D0%B8%D1%82%D0%B0%D1%83%D0%B8%D1%8F/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49258:41)
+      at TransformPluginContext.error (file:///C:/Users/Alex/Desktop/%D0%BC%D0%B5%D0%B4%D0%B8%D1%82%D0%B0%D1%83%D0%B8%D1%8F/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49253:16)
+      at normalizeUrl (file:///C:/Users/Alex/Desktop/%D0%BC%D0%B5%D0%B4%D0%B8%D1%82%D0%B0%D1%83%D0%B8%D1%8F/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64307:23)
+      at async file:///C:/Users/Alex/Desktop/%D0%BC%D0%B5%D0%B4%D0%B8%D1%82%D0%B0%D1%83%D0%B8%D1%8F/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64439:39
+      at async Promise.all (index 1)
+      at async TransformPluginContext.transform (file:///C:/Users/Alex/Desktop/%D0%BC%D0%B5%D0%B4%D0%B8%D1%82%D0%B0%D1%83%D0%B8%D1%8F/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64366:7)
+      at async PluginContainer.transform (file:///C:/Users/Alex/Desktop/%D0%BC%D0%B5%D0%B4%D0%B8%D1%82%D0%B0%D1%83%D0%B8%D1%8F/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///C:/Users/Alex/Desktop/%D0%BC%D0%B5%D0%B4%D0%B8%D1%82%D0%B0%D1%83%D0%B8%D1%8F/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+      at async viteTransformMiddleware (file:///C:/Users/Alex/Desktop/%D0%BC%D0%B5%D0%B4%D0%B8%D1%82%D0%B0%D1%83%D0%B8%D1%8F/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24)
